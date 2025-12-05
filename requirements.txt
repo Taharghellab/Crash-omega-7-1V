@@ -1,0 +1,14 @@
+flask
+flask-cors
+flask-socketio
+flask-session
+eventlet
+gunicorn
+redis
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+python-dotenv
+tensorflow-cpu
